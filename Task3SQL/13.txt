@@ -1,0 +1,3 @@
+SELECT *
+FROM Mahasiswa
+WHERE NamaMahasiswa LIKE 'D%';

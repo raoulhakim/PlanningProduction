@@ -1,0 +1,2 @@
+UPDATE Mahasiswa
+SET TanggalDaftar = '2013-09-03';

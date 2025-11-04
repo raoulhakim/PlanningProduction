@@ -1,0 +1,3 @@
+SELECT COUNT(*) AS JumlahMahasiswaSleman
+FROM Mahasiswa
+WHERE Alamat = 'Sleman';

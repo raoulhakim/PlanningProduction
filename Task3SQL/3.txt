@@ -1,0 +1,8 @@
+CREATE TABLE Mahasiswa (
+    NPM VARCHAR(8) PRIMARY KEY,
+    KodeProdi INT,
+    NamaMahasiswa VARCHAR(50),
+	TempatLahir VARCHAR(30),
+    TanggalLahir DATE,
+    Alamat VARCHAR(100),
+);

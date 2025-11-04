@@ -1,0 +1,5 @@
+ALTER TABLE Fakultas
+ALTER COLUMN KodeFakultas INT NOT NULL;
+
+ALTER TABLE Fakultas
+ADD CONSTRAINT PK_Fakultas PRIMARY KEY (KodeFakultas);

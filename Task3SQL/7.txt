@@ -1,0 +1,2 @@
+ALTER TABLE Mahasiswa
+ADD tanggalDaftar DATE;

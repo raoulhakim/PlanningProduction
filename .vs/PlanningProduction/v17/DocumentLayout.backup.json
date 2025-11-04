@@ -1,0 +1,209 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|c:\\users\\raoulhakim\\documents\\c#\\planningproduction\\planningproduction\\views\\productionplanning\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|solutionrelative:planningproduction\\views\\productionplanning\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|c:\\users\\raoulhakim\\documents\\c#\\planningproduction\\planningproduction\\controllers\\productionplanningcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|solutionrelative:planningproduction\\controllers\\productionplanningcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|c:\\users\\raoulhakim\\documents\\c#\\planningproduction\\planningproduction\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|solutionrelative:planningproduction\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|c:\\users\\raoulhakim\\documents\\c#\\planningproduction\\planningproduction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|solutionrelative:planningproduction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|c:\\users\\raoulhakim\\documents\\c#\\planningproduction\\planningproduction\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|solutionrelative:planningproduction\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|c:\\users\\raoulhakim\\documents\\c#\\planningproduction\\planningproduction\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|solutionrelative:planningproduction\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|c:\\users\\raoulhakim\\documents\\c#\\planningproduction\\planningproduction\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|solutionrelative:planningproduction\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|c:\\users\\raoulhakim\\documents\\c#\\planningproduction\\planningproduction\\models\\productionplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|solutionrelative:planningproduction\\models\\productionplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|c:\\users\\raoulhakim\\documents\\c#\\planningproduction\\planningproduction\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AB9B709-7E43-4F1F-8F4F-6F96379F5226}|PlanningProduction\\PlanningProduction.csproj|solutionrelative:planningproduction\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductionPlanningController.cs",
+              "DocumentMoniker": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\Controllers\\ProductionPlanningController.cs",
+              "RelativeDocumentMoniker": "PlanningProduction\\Controllers\\ProductionPlanningController.cs",
+              "ToolTip": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\Controllers\\ProductionPlanningController.cs",
+              "RelativeToolTip": "PlanningProduction\\Controllers\\ProductionPlanningController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T03:06:02.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\Views\\ProductionPlanning\\Index.cshtml",
+              "RelativeDocumentMoniker": "PlanningProduction\\Views\\ProductionPlanning\\Index.cshtml",
+              "ToolTip": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\Views\\ProductionPlanning\\Index.cshtml",
+              "RelativeToolTip": "PlanningProduction\\Views\\ProductionPlanning\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC8AAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T03:43:42.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\appsettings.json",
+              "RelativeDocumentMoniker": "PlanningProduction\\appsettings.json",
+              "ToolTip": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\appsettings.json",
+              "RelativeToolTip": "PlanningProduction\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-04T02:50:28.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "PlanningProduction\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "PlanningProduction\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T04:13:42.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "PlanningProduction\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\Properties\\launchSettings.json",
+              "RelativeToolTip": "PlanningProduction\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-04T04:14:03.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\Program.cs",
+              "RelativeDocumentMoniker": "PlanningProduction\\Program.cs",
+              "ToolTip": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\Program.cs",
+              "RelativeToolTip": "PlanningProduction\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T04:21:29.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PlanningProduction\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PlanningProduction\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T04:33:49.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductionPlan.cs",
+              "DocumentMoniker": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\Models\\ProductionPlan.cs",
+              "RelativeDocumentMoniker": "PlanningProduction\\Models\\ProductionPlan.cs",
+              "ToolTip": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\Models\\ProductionPlan.cs",
+              "RelativeToolTip": "PlanningProduction\\Models\\ProductionPlan.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwBEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T03:01:06.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "PlanningProduction\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\raoulhakim\\Documents\\C#\\PlanningProduction\\PlanningProduction\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "PlanningProduction\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T03:04:29.622Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

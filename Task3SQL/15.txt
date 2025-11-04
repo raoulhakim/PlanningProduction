@@ -1,0 +1,7 @@
+SELECT
+    p.NamaProdi,
+    COUNT(m.NPM) AS JumlahMahasiswa
+FROM Prodi p
+LEFT JOIN Mahasiswa m
+    ON p.KodeProdi = m.KodeProdi
+GROUP BY p.NamaProdi;

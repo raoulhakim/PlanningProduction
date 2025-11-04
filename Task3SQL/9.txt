@@ -1,0 +1,4 @@
+SELECT m.NamaMahasiswa, p.NamaProdi
+FROM Mahasiswa m
+JOIN Prodi p
+    ON m.KodeProdi = p.KodeProdi;

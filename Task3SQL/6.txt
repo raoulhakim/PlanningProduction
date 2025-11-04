@@ -1,0 +1,33 @@
+INSERT INTO Fakultas (KodeFakultas, NamaFakultas, NamaDekan)
+VALUES
+(1, 'Teknik', 'Ahmad Riyadi'),
+(2, 'Pertanian', 'Paiman'),
+(3, 'Ekonomi', 'Sukhemi'),
+(4, 'Keguruan', 'Suharni');
+
+INSERT INTO Prodi (KodeProdi, KodeFakultas, NamaProdi, NamaKetuaProdi)
+VALUES
+(11, 1, 'Teknik Informatika', 'Bachtiar Dwi Effendi'),
+(21, 2, 'Agroteknologi', 'Bahrum'),
+(31, 3, 'Manajemen', 'Vita'),
+(41, 4, 'PPKN', 'Sigit'),
+(42, 4, 'Sejarah', 'Gunawan'),
+(43, 4, 'Pendidikan Matematika', 'Tri'),
+(44, 4, 'Bimbingan Konseling', 'Siswanti'),
+(45, 4, 'PGSD', 'Haniek');
+
+INSERT INTO Mahasiswa (NPM, KodeProdi, NamaMahasiswa, TempatLahir, TanggalLahir, Alamat) 
+VALUES
+('08110167', 11, 'Andi', 'Jakarta', '1988-03-12', 'Gunung Kidul'),
+('08110231', 11, 'Joko', 'Sleman', '1989-02-11', 'Sleman'),
+('08210232', 21, 'Budi', 'Bantul', '1988-09-15', 'Bantul'),
+('08210233', 21, 'Cici', 'Purwokerto', '1987-09-21', 'Bantul'),
+('08310234', 31, 'Didi', 'Bandung', '1987-10-11', 'Kodya'),
+('08320235', 32, 'Alfin', 'Makassar', '1986-09-22', 'Kodya'),
+('08320236', 32, 'Dodi', 'Gunung Kidul', '1979-03-24', 'Gunung Kidul'),
+('08320237', 32, 'Derri', 'Pangkal Pinang', '1984-02-09', 'Sleman'),
+('08401012', 41, 'Dudung', 'Kebumen', '1986-08-25', 'Sleman'),
+('08401022', 41, 'Afgan', 'Palembang', '1986-11-21', 'Kulon Progo'),
+('08401023', 42, 'Didi', 'Kutoarjo', '1986-09-11', 'Kulon Progo'),
+('08401024', 43, 'Firza', 'Purworejo', '1986-11-09', 'Kulon Progo'),
+('08401025', 44, 'Zahir', 'Temom', '1986-11-11', 'Kulon Progo');

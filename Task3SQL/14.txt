@@ -1,0 +1,3 @@
+UPDATE Mahasiswa
+SET TanggalLahir = '1990-01-20'
+WHERE NamaMahasiswa = 'Joko';

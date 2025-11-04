@@ -1,0 +1,3 @@
+SELECT NamaMahasiswa, Alamat
+FROM Mahasiswa
+WHERE YEAR(TanggalLahir) BETWEEN 1970 AND 1979;

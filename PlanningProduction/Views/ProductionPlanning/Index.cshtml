@@ -1,0 +1,249 @@
+﻿@model List<PlanningProduction.Models.ProductionPlan>
+
+@{
+    ViewData["Title"] = "Planning Production";
+}
+
+<div style="text-align: start; margin-bottom: 15px;">
+    <h2>@ViewData["Title"]</h2>
+    <p> Daily Production Balancing System </p>
+</div>
+
+<div>
+    <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#modalAddPlan">
+        <strong>Add Production Plan</strong>
+    </button>
+</div>
+
+<hr />
+
+@if (Model != null && Model.Count > 0)
+{
+    @foreach (var item in Model)
+    {
+        <div style="margin-bottom: 50px;">
+
+            <!-- heade -->
+            <div style="margin-bottom: 20px;">
+                <h4 style="color: #000000;">Planning @item.Id</h4>
+                <p style="color: #6c757d;">
+                    @item.CreatedDate.ToString("dd MMMM yyyy, HH:mm")
+                </p>
+            </div>
+
+            <!-- Tabel  -->
+            <div class="row">
+                <!-- Tabel 1 planning Original -->
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5 style=" text-align: center;">Planning Original</h5>
+                        </div>
+                        <div class="card-body">
+                            <table class="table table-bordered">
+                                <thead>
+                                    <tr>
+                                        <th style="text-align: center; width: 50%;">Hari</th>
+                                        <th style="text-align: center; width: 50%;">Jumlah</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr style="@(item.SeninOriginal == 0 ? "background-color: #e18589;" : "")">
+                                        <td style="text-align: center;">Senin</td>
+                                        <td style="text-align: center;">@item.SeninOriginal
+                                        </td>
+                                    </tr>
+                                    <tr style="@(item.SelasaOriginal == 0 ? "background-color: #e18589;" : "")">
+                                        <td style="text-align: center;">Selasa</td>
+                                        <td style="text-align: center;">@item.SelasaOriginal
+                                        </td>
+                                    </tr>
+                                    <tr style="@(item.RabuOriginal == 0 ? "background-color: #e18589;" : "")">
+                                        <td style="text-align: center;">Rabu</td>
+                                        <td style="text-align: center;">@item.RabuOriginal
+                                        </td>
+                                    </tr>
+                                    <tr style="@(item.KamisOriginal == 0 ? "background-color: #e18589;" : "")">
+                                        <td style="text-align: center;">Kamis</td>
+                                        <td style="text-align: center;">@item.KamisOriginal
+                                        </td>
+                                    </tr>
+                                    <tr style="@(item.JumatOriginal == 0 ? "background-color: #e18589;" : "")">
+                                        <td style="text-align: center;">Jumat</td>
+                                        <td style="text-align: center;">@item.JumatOriginal
+                                        </td>
+                                    </tr>
+                                    <tr style="@(item.SabtuOriginal == 0 ? "background-color: #e18589;" : "")">
+                                        <td style="text-align: center;">Sabtu</td>
+                                        <td style="text-align: center;">@item.SabtuOriginal
+                                        </td>
+                                    </tr>
+                                    <tr style="@(item.MingguOriginal == 0 ? "background-color: #e18589;" : "")">
+                                        <td style="text-align: center;">Minggu</td>
+                                        <td style="text-align: center;">@item.MingguOriginal
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tabel 2 auto planned -->
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5 style="text-align: center;">Auto Planned</h5>
+                        </div>
+                        <div class="card-body">
+                            <table class="table table-bordered">
+                                <thead>
+                                    <tr>
+                                        <th style="text-align: center; width: 50%;">Hari</th>
+                                        <th style="text-align: center; width: 50%;">Jumlah</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr style="@(item.SeninPlanned == 0 ? "background-color: #e18589;" : "")">
+                                        <td style="text-align: center;">Senin</td>
+                                        <td style="text-align: center;">
+                                            @item.SeninPlanned</td>
+                                    </tr>
+                                    <tr style="@(item.SelasaPlanned == 0 ? "background-color: #e18589;" : "")">
+                                        <td style="text-align: center;">Selasa</td>
+                                        <td style="text-align: center;">
+                                            @item.SelasaPlanned</td>
+                                    </tr>
+                                    <tr style="@(item.RabuPlanned == 0 ? "background-color: #e18589;" : "")">
+                                        <td style="text-align: center;">Rabu</td>
+                                        <td style="text-align: center;">
+                                            @item.RabuPlanned</td>
+                                    </tr>
+                                    <tr style="@(item.KamisPlanned == 0 ? "background-color: #e18589;" : "")">
+                                        <td style="text-align: center;">Kamis</td>
+                                        <td style="text-align: center;">
+                                            @item.KamisPlanned</td>
+                                    </tr>
+                                    <tr style="@(item.JumatPlanned == 0 ? "background-color: #e18589;" : "")">
+                                        <td style="text-align: center;">Jumat</td>
+                                        <td style="text-align: center;">
+                                            @item.JumatPlanned</td>
+                                    </tr>
+                                    <tr style="@(item.SabtuPlanned == 0 ? "background-color: #e18589;" : "")">
+                                        <td style="text-align: center;">Sabtu</td>
+                                        <td style="text-align: center;">
+                                            @item.SabtuPlanned</td>
+                                    </tr>
+                                    <tr style="@(item.MingguPlanned == 0 ? "background-color: #e18589;" : "")">
+                                        <td style="text-align: center;">Minggu</td>
+                                        <td style="text-align: center;">
+                                            @item.MingguPlanned</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+}
+else
+{
+    <p>No production plans data.</p>
+}
+
+<!-- #region Modal Popup Add Plan -->
+<div class="modal fade" id="modalAddPlan" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+
+            <div class="modal-header" style="background-color: #797676; color: white;">
+                <h5 class="modal-title">Add New Planning</h5>
+                <button type="button" class="close" data-bs-dismiss="modal" style="color: #252525;">
+                    <span>&times;</span>
+                </button>
+            </div>
+
+            <!-- modal-body -->
+            <div class="modal-body">
+                <form method="post" action="/ProductionPlanning/CreatePlan" id="formTambahRencana">
+                    <p style="color: #6c757d; font-size: 14px;">Input jumlah planning produksi setiap hari
+                        (isi 0 untuk hari libur)</p>
+
+                    <div class="row">
+                        <div class="col-md-3">
+                            <div class="form-group">
+                                <label>Senin:</label>
+                                <input type="number" name="SeninOriginal" class="form-control" min="0" placeholder="0"
+                                    required />
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="form-group">
+                                <label>Selasa:</label>
+                                <input type="number" name="SelasaOriginal" class="form-control" min="0" placeholder="0"
+                                    required />
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="form-group">
+                                <label>Rabu:</label>
+                                <input type="number" name="RabuOriginal" class="form-control" min="0" placeholder="0"
+                                    required />
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="form-group">
+                                <label>Kamis:</label>
+                                <input type="number" name="KamisOriginal" class="form-control" min="0" placeholder="0"
+                                    required />
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label>Jumat:</label>
+                                <input type="number" name="JumatOriginal" class="form-control" min="0" placeholder="0"
+                                    required />
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label>Sabtu:</label>
+                                <input type="number" name="SabtuOriginal" class="form-control" min="0" placeholder="0"
+                                    required />
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label>Minggu:</label>
+                                <input type="number" name="MingguOriginal" class="form-control" min="0" placeholder="0"
+                                    required />
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- modal-footer -->
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="submit" form="formTambahRencana" class="btn btn-success">
+                    Add
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- #endregion -->
+
+@section Scripts {
+    <script>
+        // rEset form ketika modal ditutup
+        $('#modalAddPlan').on('hidden.bs.modal', function () {
+            $('#formTambahRencana')[0].reset();
+            // set semua input number ke 0
+            $('input[type="number"]').val('0');
+        });
+    </script>
+}

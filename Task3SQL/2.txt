@@ -1,0 +1,6 @@
+CREATE TABLE Prodi (
+    KodeProdi INT,
+    KodeFakultas INT,
+	NamaProdi VARCHAR(30),
+	NamaKetuaProdi VARCHAR(50)
+);

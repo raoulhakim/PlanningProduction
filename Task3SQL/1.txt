@@ -1,0 +1,5 @@
+CREATE TABLE Fakultas (
+    KodeFakultas INT,
+    NamaFakultas VARCHAR(30),
+	NamaDekan VARCHAR(50)
+);

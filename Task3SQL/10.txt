@@ -1,0 +1,9 @@
+SELECT TOP 3
+    m.NamaMahasiswa,
+    m.Alamat,
+    m.TanggalLahir
+FROM Mahasiswa m
+JOIN Prodi p ON m.KodeProdi = p.KodeProdi
+JOIN Fakultas f ON p.KodeFakultas = f.KodeFakultas
+WHERE f.KodeFakultas = 1
+ORDER BY m.TanggalLahir;
